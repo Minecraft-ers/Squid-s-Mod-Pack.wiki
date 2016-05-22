@@ -1,1 +1,1 @@
-These are 1.6.4, so you will have to download 1.6.4 Forge at... [not yet up] (https://github.com/Minecraft-ers/Squid-s-Mod-Pack/wiki/How-To-Install)
+These are 1.6.4, so you will have to download 1.6.4 Forge at... [http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.6.4.html] (http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.6.4.html). Then install the ZIP pack at... [https://github.com/Minecraft-ers/Squid-s-Mod-Pack/zipball/master] (https://github.com/Minecraft-ers/Squid-s-Mod-Pack/zipball/master). 
